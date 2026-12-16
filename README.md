@@ -47,3 +47,5 @@ python -m unittest discover -s tests -v
 ```
 
 The tests use mocks and do not capture the desktop, send network requests, or require Omarchy.
+See [the Omarchy completion plan](docs/OMARCHY_COMPLETION_PLAN.md) for the implementation sequence,
+acceptance criteria, and handoff notes.
